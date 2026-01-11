@@ -1,0 +1,63 @@
+﻿@page
+@model HotelBookingApp.Pages.RoomSearchModel
+@{
+    ViewData["Title"] = "Room Search";
+}
+
+<h1>@ViewData["Title"]</h1>
+<p>Search for room here.</p>
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="@Model.StartDate" style="width:125px">Select Start Date:</label>
+        <input type="date" asp-for="@Model.StartDate" value="@Model.StartDate.ToString("yyyy-MM-dd")" min="@DateTime.Now.Date.ToString("yyyy-MM-dd")" />
+    </div>
+    <div class="form-group">
+        <label asp-for="@Model.EndDate" style="width:125px">Select End Date:</label>
+        <input type="date" asp-for="@Model.EndDate" value="@Model.EndDate.Date.ToString("yyyy-MM-dd")" min="@Model.StartDate.Date.AddDays(1).ToString("yyyy-MM-dd")" />
+    </div>
+    <button type="submit" class="btn btn-primary">Search</button>
+
+</form>
+
+<br />
+<hr />
+<br />
+
+@if (Model.AvailableRoomTypes?.Count > 0)
+{
+    <div name="roomList">
+
+        <h2>Available Rooms</h2>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Room Type</th>
+                    <th>Price</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var roomType in Model.AvailableRoomTypes)
+                {
+                    <tr>
+                        <td>
+                            <strong>@roomType.Title</strong><br />
+                            <p>@roomType.Description</p>
+                        </td>
+                        <td>@string.Format("{0:C}", roomType.Price)</td>
+                        <td><a asp-page="/BookRoom"
+                                asp-route-startDate="@Model.StartDate.ToShortDateString()"
+                                asp-route-endDate="@Model.EndDate.ToLongDateString()"
+                                asp-route-roomTypeId="@roomType.Id">Book Now</a>
+                        </td>
+                    </tr>
+                }
+                
+            </tbody>
+        </table>
+
+
+    </div>
+}

@@ -1,0 +1,30 @@
+﻿@page
+@model HotelBookingApp.Pages.BookRoomModel
+@{
+    ViewData["Title"] = "Book Room";
+}
+
+<h1>Book Room</h1>
+<p>Start Date: @Model.StartDate</p>
+<p>End Date: @Model.EndDate</p>
+<br
+<h2>Room Title: @Model.RoomType.Title</h2>
+<p>Room Description: <br />@Model.RoomType.Description </p>
+<br />
+<p><strong>Total Price: @(Model.TotalPrice/100M)</strong></p>
+<br />
+<br />
+
+
+<form method="post">
+    <div class="form-group">
+        <label asp-for="@Model.FirstName" style="width:100px">First Name:</label>
+        <input type="text" asp-for="@Model.FirstName" />
+    </div>
+    <div class="form-group">
+        <label asp-for="@Model.LastName" style="width:100px">Last Name:</label>
+        <input type="text" asp-for="@Model.LastName" />
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+
+</form>

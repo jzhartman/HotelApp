@@ -1,0 +1,22 @@
+﻿@page
+@model HotelBookingApp.Pages.ConfirmationModel
+@{
+    ViewData["Title"] = "Booking Confirmation";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<p>Congratulations @Model.booking[0] @Model.booking[1]!</p>
+<p>Your booking has been confirmed!</p>
+
+<h2>Booking Details</h2>
+<p>Check-In Time: @Model.booking[2] at 3:00 PM</p>
+<p>Check-Out Time: @Model.booking.[3] at 11:00 AM</p>
+<br />
+<p>Room Title: @Model.booking[4]</p>
+<p>Room Description: <br />@Model.booking[5]</p>
+<p>Total Cost: @Model.booking[6]</p>
+
+<form method="post">
+    <button type="submit" class="btn btn-primary">Close</button>
+</form>

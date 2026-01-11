@@ -1,0 +1,10 @@
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\bin\Debug\HotelAppDB.dacpac
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\bin\Debug\HotelAppDB.dll
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\bin\Debug\HotelAppDB.pdb
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\HotelAppDB.sqlproj.AssemblyReference.cache
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\HotelAppDB.dll
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\HotelAppDB.pdb
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\Model.xml
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\refactor.xml
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\postdeploy.sql
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppDB\obj\Debug\predeploy.sql

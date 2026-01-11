@@ -1,0 +1,12 @@
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.csproj.AssemblyReference.cache
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.AssemblyInfoInputs.cache
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.AssemblyInfo.cs
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.csproj.CoreCompileInputs.cache
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\bin\Debug\net8.0\HotelAppLibrary.deps.json
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\bin\Debug\net8.0\HotelAppLibrary.dll
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\bin\Debug\net8.0\HotelAppLibrary.pdb
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.dll
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\refint\HotelAppLibrary.dll
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\HotelAppLibrary.pdb
+C:\Programming\C Sharp Mastercourse\HotelManagmentApp\HotelApp\HotelAppLibrary\obj\Debug\net8.0\ref\HotelAppLibrary.dll
